@@ -26,7 +26,6 @@
     "@shopify/flash-list": "~2.3.3",
     "@toon-format/toon": "^4.4.0",
     "ai": "^7.1.4",
-    "buffer": "^6.0.3",
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.4",
     "drizzle-zod": "^0.8.3",
