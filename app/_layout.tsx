@@ -3,7 +3,7 @@ import migrations from '@/drizzle/migrations';
 import '@/global.css';
 import { registerDevMenuItems } from '@/lib/devMenu';
 import { useMigrations } from 'drizzle-orm/expo-sqlite/migrator';
-import { NativeTabs } from 'expo-router/unstable-native-tabs';
+import { NativeTabs } from 'expo-router/native-tabs';
 import { Text, View } from 'react-native';
 
 export default function RootLayout() {

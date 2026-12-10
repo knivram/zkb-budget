@@ -12,8 +12,8 @@ A React Native/Expo app for tracking personal finances using transaction data ex
 
 ## Tech Stack
 
-- [Expo](https://expo.dev) SDK 54 with [Expo Router](https://docs.expo.dev/router/introduction/) 6
-- React Native 0.81
+- [Expo](https://expo.dev) SDK 58 with [Expo Router](https://docs.expo.dev/router/introduction/) 58
+- React Native 0.88
 - TypeScript
 - [Drizzle ORM](https://orm.drizzle.team/) with Expo SQLite
 - [NativeWind](https://www.nativewind.dev/) (TailwindCSS for React Native)

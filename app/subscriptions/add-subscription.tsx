@@ -8,7 +8,7 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { eq } from 'drizzle-orm';
 import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { Controller, useForm } from 'react-hook-form';
+import { Controller, useForm, useWatch } from 'react-hook-form';
 import { KeyboardAvoidingView, Platform, ScrollView, Text, TextInput, View } from 'react-native';
 import { z } from 'zod';
 
@@ -61,7 +61,6 @@ export default function AddSubscription() {
     control,
     handleSubmit,
     formState: { errors, isValid, isSubmitting },
-    watch,
     reset,
   } = useForm<SubscriptionFormData>({
     resolver: zodResolver(subscriptionSchema),
@@ -109,7 +108,8 @@ export default function AddSubscription() {
     }
   }, [isEditing, subscriptionId, reset]);
 
-  const billingCycleText = BILLING_CYCLES[watch('billingCycleIndex')];
+  const billingCycleIndex = useWatch({ control, name: 'billingCycleIndex' });
+  const billingCycleText = BILLING_CYCLES[billingCycleIndex];
   const billingCycleLabel = billingCycleLabels[billingCycleText];
 
   const onSubmit = async (data: SubscriptionFormData) => {
